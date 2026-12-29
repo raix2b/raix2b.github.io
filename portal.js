@@ -30,12 +30,22 @@ const slides=[
  ['parceria','Desenvolver novas ofertas','Se vários clientes fazem a mesma solicitação, podemos transformá-la em um novo serviço e testar a demanda e o custo de execução.']
 ];
 let current=0;
-document.querySelectorAll('figcaption button').forEach((button,i)=>button.onclick=()=>{
- current=(current+(i?1:2))%3;
+function moveSlide(delta){
+ current=(current+delta+slides.length)%slides.length;
  const [art,caption,detail]=slides[current];
  document.querySelector('#detail').textContent=detail;
  document.querySelector('figure img').src='/ix-'+art+'.svg?v=2';
- document.querySelector('#caption').innerHTML='<b>0'+(current+1)+'</b>'+caption;
+ document.querySelector('#caption').textContent=caption;
+ document.querySelector('#step').textContent=String(current+1).padStart(2,'0');
+ document.querySelector('#upcoming').textContent=slides[(current+1)%slides.length][1];
+}
+document.querySelector('#previous').onclick=()=>moveSlide(-1);
+document.querySelector('#advance').onclick=()=>moveSlide(1);
+document.querySelector('.controls').addEventListener('keydown',e=>{
+ if(!e.altKey&&!e.metaKey&&!e.ctrlKey&&['ArrowLeft','ArrowRight'].includes(e.key)){
+  e.preventDefault();
+  moveSlide(e.key==='ArrowRight'?1:-1);
+ }
 });
 const stack=[],back=document.querySelector('#back');
 function display(body){
