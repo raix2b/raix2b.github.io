@@ -35,3 +35,39 @@ figure img{position:static;display:block;width:56%;margin:20px auto 5px}figcapti
 .card{grid-template-columns:12% 1fr auto;min-height:92px;padding:19px 0}.card span:last-child{grid-column:2;grid-row:1;font-size:clamp(19px,4.8vw,24px)}.arrow{grid-column:3}footer .wrap{font-size:14px}
 }
 @media print{header,footer,.tools,.links{display:none}article{font-size:12pt}}
+
+/* Abertura e navegação por perguntas */
+nav a[aria-current]{text-decoration:underline;text-underline-offset:.5em;text-decoration-color:var(--blue)}
+.hero{padding-bottom:calc(3.7*var(--u))}
+.hero h1{margin-bottom:calc(2*var(--u))}
+.sub{max-width:32em;line-height:1.46;text-wrap:pretty;width:90%}
+figure img{position:static;width:95%;margin:-4% 0 0 -2%}
+figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto auto;margin:0;row-gap:10px}
+#caption{font-weight:700;font-size:1.08em;line-height:1.17}
+#caption b{margin-right:.7em}
+#detail{grid-column:1/-1;line-height:1.45;color:var(--muted);min-height:4.35em;text-wrap:pretty}
+.grid.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.five .card{align-content:start}
+.five .card span:last-child{font-size:clamp(19px,1.67vw,28px);text-wrap:balance}
+.more{display:flex;gap:2em;margin-top:2em;color:var(--blue)}
+.browse{padding-bottom:1.4em}
+@media(min-width:801px) and (max-width:1150px){
+ .grid.five{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero .label{font-size:1.04vw;letter-spacing:.09em}
+ .sub{font-size:17px}
+ figure img{width:90%;margin:auto}
+ nav{font-size:15px;gap:2vw}
+ #detail{min-height:5.8em}
+}
+@media(max-width:800px){
+ .hero .label{letter-spacing:.075em;line-height:1.45;font-size:clamp(10px,2.8vw,14px);text-wrap:balance}
+ .hero h1{margin:18px 0}
+ .sub{font-size:clamp(16px,4vw,20px);width:auto;max-width:none}
+ figure img{width:51%;margin:20px auto 8px}
+ #caption{font-size:clamp(15px,4.1vw,19px)}
+ #detail{font-size:clamp(15px,3.85vw,18px);min-height:5.8em}
+ .grid.five{grid-template-columns:1fr}
+ .tabs a{flex:1;text-align:center;font-size:clamp(14px,3.85vw,18px);text-wrap:balance;align-content:center}
+ .more{font-size:15px;gap:1.2em;justify-content:space-between}
+}
+#caption{text-wrap:balance}

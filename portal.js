@@ -1,21 +1,40 @@
 const dialog=document.querySelector('dialog'), content=dialog.querySelector('article');
-const groups=['situacoes','perfis','servicos'];
+const groups=['perfis','servicos','situacoes'];
 function switchGroup(){
  const id=location.hash.slice(1);
  for(const group of groups){
   const active=group===(groups.includes(id)?id:groups[0]);
   document.querySelector('#lista-'+group).hidden=!active;
-  const tab=document.querySelector('.tabs a[href="#'+group+'"]');
-  if(active)tab.setAttribute('aria-current','true');else tab.removeAttribute('aria-current');
+  document.querySelectorAll('a[href="#'+group+'"]').forEach(tab=>{
+   if(active)tab.setAttribute('aria-current','true');else tab.removeAttribute('aria-current');
+  });
  }
 }
-switchGroup();addEventListener('hashchange',switchGroup);
-const slides=[['capacidade','Ampliar a capacidade de entrega'],['foco','Preservar o foco'],['parceria','Desenvolver novas ofertas']];
+switchGroup();
+addEventListener('hashchange',switchGroup);
+document.addEventListener('click',event=>{
+ const link=event.target.closest('a[href^="#"]');
+ if(!link||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ if(dialog.open)dialog.close();
+ if(location.hash!==link.hash)history.pushState(null,'',link.hash);
+ switchGroup();
+ if(!link.closest('.tabs')){
+  document.querySelector('.tabs a[aria-current]').focus({preventScroll:true});
+  document.querySelector('.browse').scrollIntoView({block:'start'});
+ }
+});
+const slides=[
+ ['capacidade','Ampliar a capacidade de entrega',document.querySelector('#detail').textContent],
+ ['foco','Preservar o foco','Você conduz as entrevistas e define as recomendações. Eu organizo os dados e preparo o relatório para a sua revisão.'],
+ ['parceria','Desenvolver novas ofertas','Se vários clientes fazem a mesma solicitação, podemos transformá-la em um novo serviço e testar a demanda e o custo de execução.']
+];
 let current=0;
 document.querySelectorAll('figcaption button').forEach((button,i)=>button.onclick=()=>{
  current=(current+(i?1:2))%3;
- const [art,caption]=slides[current];
- document.querySelector('figure img').src='/ix-'+art+'.svg';
+ const [art,caption,detail]=slides[current];
+ document.querySelector('#detail').textContent=detail;
+ document.querySelector('figure img').src='/ix-'+art+'.svg?v=2';
  document.querySelector('#caption').innerHTML='<b>0'+(current+1)+'</b>'+caption;
 });
 const stack=[],back=document.querySelector('#back');
@@ -42,7 +61,7 @@ document.addEventListener('click',async event=>{
  }catch{if(ticket===request)location.assign(a.href)}
 });
 document.querySelector('#open').onclick=()=>{
- const menu='<h2>Menu</h2><div class="links">'+document.querySelector('nav').innerHTML+'<a href="/sobre.html">Sobre Ricardo Aldana</a></div>';
+ const menu='<h2>Menu</h2><div class="links">'+document.querySelector('nav').innerHTML+document.querySelector('.more').innerHTML+'<a href="/sobre.html">Sobre Ricardo Aldana</a></div>';
  stack.push(menu);display(menu);
 };
 back.onclick=()=>{stack.pop();display(stack.at(-1))};
