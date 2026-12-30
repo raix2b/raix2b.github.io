@@ -1,6 +1,6 @@
 dialog.ra-contact{
  position:fixed;inset:0;margin:auto;padding:0;
- width:min(580px,calc(100% - 32px));height:fit-content;
+ width:min(632px,calc(100% - 32px));height:fit-content;
  max-height:calc(100dvh - 40px);overflow:auto;
  color:var(--ink);background:#f8fafc;
  border:1px solid #d6e1ea;border-radius:12px;
@@ -19,7 +19,7 @@ dialog.ra-contact{
 .ra-options{display:flex;gap:11px}
 .ra-options a{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 15px;min-height:47px;border:1px solid #8195a9;border-radius:5px;font-weight:600;font-size:16px;letter-spacing:-.012em}
 .ra-options a:hover,.ra-options a:focus-visible{border-color:var(--blue);background:#e7eff6;color:var(--ink)}
-@media(max-width:610px){
+@media(max-width:665px){
  .ra-box{padding:15px 20px 24px}
  .ra-head{padding-bottom:8px}
  .ra-channels{display:block;margin-top:18px}
@@ -28,9 +28,9 @@ dialog.ra-contact{
  .ra-kind{text-align:left;font-size:15px;margin-bottom:8px}
  .ra-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}
  .ra-options a{font-size:15px;gap:6px;padding:10px 5px}
- .ra-row:last-child .ra-options{grid-template-columns:1fr 1fr 46px}
+ .ra-row:last-child .ra-options{grid-template-columns:repeat(3,1fr)}
  .ra-options svg{width:19px;height:19px}
 }
-@media(max-width:375px){.ra-row:last-child .ra-options a{flex-direction:column;font-size:13px;gap:3px}.ra-row:last-child .ra-options{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:355px){.ra-box{padding-inline:14px}.ra-options a{font-size:14px;gap:4px}.ra-head h2{font-size:21px}}
+@media(max-width:445px){.ra-row:last-child .ra-options a{flex-direction:column;font-size:14px;gap:4px}}
+@media(max-width:355px){.ra-box{padding-inline:12px}.ra-options a{font-size:14px;gap:4px}.ra-row:last-child .ra-options a{font-size:13px;padding-inline:2px}.ra-head h2{font-size:21px}}
 @supports not (grid-template-columns:subgrid){.ra-channels{display:block}.ra-row{grid-template-columns:115px auto;gap:14px}.ra-row+.ra-row{margin-top:14px}}
