@@ -4,6 +4,7 @@ header nav a{white-space:nowrap}
 .intro .label{justify-self:start;font-size:clamp(12px,1vw,16px);letter-spacing:.1em}
 .intro img{width:90%;height:auto;grid-area:1/2/4/3;justify-self:end}
 .intro h1{font-size:clamp(50px,6.7vw,112px);line-height:1.04;margin:.24em 0 .3em -.045em}
+@media(min-width:801px){.intro>p{grid-column:1}}
 .intro p{font-size:clamp(21px,1.98vw,33px);line-height:1.34;letter-spacing:-.024em;max-width:45ch;text-wrap:pretty}
 .split{display:grid;grid-template-columns:36% 60%;gap:4%;padding:clamp(44px,4.4vw,78px) 0}
 .first,.demo{border-top:1px solid var(--line)}
