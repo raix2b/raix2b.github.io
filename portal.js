@@ -60,7 +60,7 @@ function display(body){
 let request=0;
 document.addEventListener('click',async event=>{
  const a=event.target.closest('a');
- if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button||a.origin!==location.origin||!a.pathname.endsWith('.html')||!dialog.showModal)return;
+ if(!a||a.pathname==='/producao-tecnica.html'||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button||a.origin!==location.origin||!a.pathname.endsWith('.html')||!dialog.showModal)return;
  event.preventDefault();
  const ticket=++request;
  try{
