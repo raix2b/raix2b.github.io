@@ -39,7 +39,7 @@ figure img{position:static;display:block;width:56%;margin:20px auto 5px}figcapti
 /* Abertura e navegação por perguntas */
 nav a[aria-current]{text-decoration:underline;text-underline-offset:.5em;text-decoration-color:var(--blue)}
 .hero{padding-bottom:calc(3.7*var(--u))}
-.hero h1{margin-bottom:calc(2*var(--u))}
+.hero h1{font-size:calc(6.46*var(--u));margin-bottom:calc(2*var(--u))}
 .sub{max-width:32em;line-height:1.46;text-wrap:pretty;width:90%}
 figure img{position:static;width:95%;margin:-4% 0 0 -2%}
 figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto auto;margin:0;row-gap:10px}
@@ -61,7 +61,7 @@ figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto auto;margin:0;r
 }
 @media(max-width:800px){
  .hero .label{letter-spacing:.075em;line-height:1.45;font-size:clamp(10px,2.8vw,14px);text-wrap:balance}
- .hero h1{margin:18px 0}
+ .hero h1{font-size:min(11.55vw,71.5px);margin:18px 0}
  .sub{font-size:clamp(16px,4vw,20px);width:auto;max-width:none}
  figure img{width:51%;margin:20px auto 8px}
  #caption{font-size:clamp(15px,4.1vw,19px)}
