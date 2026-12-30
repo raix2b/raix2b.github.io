@@ -60,7 +60,7 @@ function display(body){
 let request=0;
 document.addEventListener('click',async event=>{
  const a=event.target.closest('a');
- if(!a||['/producao-tecnica.html','/treinamentos-e-conteudos.html','/solucoes-digitais.html'].includes(a.pathname)||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button||a.origin!==location.origin||!a.pathname.endsWith('.html')||!dialog.showModal)return;
+ if(!a||['/producao-tecnica.html','/treinamentos-e-conteudos.html','/solucoes-digitais.html','/gestao-de-projetos.html'].includes(a.pathname)||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button||a.origin!==location.origin||!a.pathname.endsWith('.html')||!dialog.showModal)return;
  event.preventDefault();
  const ticket=++request;
  try{
