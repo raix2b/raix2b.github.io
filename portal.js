@@ -25,7 +25,7 @@ document.addEventListener('click',event=>{
  }
 });
 const slides=[
- ['capacidade','Ampliar a capacidade de entrega',document.querySelector('#detail').textContent],
+ ['capacidade','Ampliando a capacidade de entrega',document.querySelector('#detail').textContent],
  ['foco','Preservar o foco','Você conduz as entrevistas e define as recomendações. Eu organizo os dados e preparo o relatório para a sua revisão.'],
  ['parceria','Desenvolver novas ofertas','Se vários clientes fazem a mesma solicitação, podemos transformá-la em um novo serviço e testar a demanda e o custo de execução.']
 ];
