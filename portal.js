@@ -26,8 +26,8 @@ document.addEventListener('click',event=>{
 });
 const slides=[
  ['capacidade','Ampliando a capacidade de entrega',document.querySelector('#detail').textContent],
- ['foco','Preservar o foco','Você conduz as entrevistas e define as recomendações. Eu organizo os dados e preparo o relatório para a sua revisão.'],
- ['parceria','Desenvolver novas ofertas','Se vários clientes fazem a mesma solicitação, podemos transformá-la em um novo serviço e testar a demanda e o custo de execução.']
+ ['foco','Preservando o foco','Quando você precisa se concentrar em ações estratégicas, eu atuo nas atividades complementares.'],
+ ['parceria','Desenvolvendo novas ofertas','Juntos desenvolvemos inovações que permitem novas entregas, ampliando o seu repertório e portfólio.']
 ];
 let current=0;
 function moveSlide(delta){
