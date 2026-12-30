@@ -31,6 +31,9 @@
           <a href="https://www.instagram.com/ricardoaldana.info/" target="_blank" rel="noopener noreferrer">
             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.7" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg>Instagram
           </a>
+          <a href="https://x.com/ricardoaldanax" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2h6l14 20h-6zM21 2l-7.65 8.7M10.65 13.3 3 22" stroke-linejoin="miter" stroke-linecap="butt"/></svg>
+          </a>
         </div>
       </div>
     </div>
