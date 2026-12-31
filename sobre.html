@@ -6,6 +6,15 @@
 <style>
 body{background-color:var(--paper)}
 .intro img{object-fit:contain;aspect-ratio:1/1}
+@media(min-width:801px){
+  /* A borda do retrato acompanha a coluna de leitura de Minha trajetória. */
+  .intro,.first{--reading-size:clamp(18px,1.36vw,23px);--reading-limit:64ch}
+  .first>div{font-size:var(--reading-size);max-width:var(--reading-limit)}
+  .intro .label{grid-area:1/1}
+  .intro h1{grid-area:2/1}
+  .intro p{grid-area:3/1}
+  .intro img{grid-column:1/-1;width:27%;font-size:var(--reading-size);margin-right:max(0px,60% - var(--reading-limit))}
+}
 .career{border-top:1px solid var(--line)}
 .milestones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0;list-style:none;margin:clamp(32px,3.4vw,56px) 0 28px}
 .milestones li{position:relative;border-top:1px solid #80a9ca;padding:25px 1.35vw 0 0}
