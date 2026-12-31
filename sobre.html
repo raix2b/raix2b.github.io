@@ -4,10 +4,6 @@
 <script defer src="/contatos.js?v=3"></script>
 <style>
 
-
-
-:root{--photo:url("/ricardo-aldana-perfil.webp")}
-
 header>nav{gap:min(2.15vw,38px)}
 header{position:relative;z-index:3;border:0}
 @media(min-width:931px) and (max-width:1140px){header>nav{gap:1.25vw;font-size:14px}}
@@ -16,14 +12,9 @@ header{position:relative;z-index:3;border:0}
 .bio h1,.bio h2,.bio h3{margin:0;line-height:1.1;text-wrap:balance}
 .bio h2{font-size:clamp(32px,3.3vw,54px);letter-spacing:-.05em}
 .bio h3{font-size:clamp(22px,1.75vw,30px);letter-spacing:-.032em}
-.portrait{display:flex;align-items:center;aspect-ratio:3/1;background:#162f46 var(--photo) 20% top/cover no-repeat;color:white}
-.portrait .identity{margin:3% 6.5% 3% auto;width:54%;text-align:right}
-.identity h1{font-size:clamp(41px,5.2vw,98px);font-weight:700;letter-spacing:-.043em}
-.identity .role{color:#e8f3fa;font-size:clamp(18px,1.84vw,34px);line-height:1.22;letter-spacing:-.02em;margin:.52em 0 0}
-
 
 .profile{display:block;max-width:74ch;margin-inline:auto;font-size:clamp(18px,1.43vw,25px);padding:clamp(28px,3vw,58px) 0}
-.profile p{font-size:inherit;line-height:1.55;margin:0}.profile p+p{margin-top:1em}.profile p:first-child{color:var(--ink)}
+.profile p{font-size:inherit;line-height:1.55;margin:0}.profile p+p{margin-top:1em}.bio .profile h1{font-size:clamp(26px,2.6vw,42px);letter-spacing:-.035em;line-height:1.17;color:var(--ink);margin-bottom:.55em}.profile h1+p{color:var(--ink)}
 .profile b,.bio strong{color:var(--ink);font-weight:600}
 .jump3{display:flex;gap:4%;align-items:center;border-block:1px solid var(--line);color:var(--blue);font-size:clamp(15px,1.12vw,19px);font-weight:bold;flex-wrap:wrap;padding:8px 0}
 .jump3 a{padding:9px 0}.jump3 a:last-child{margin-left:auto}
@@ -56,33 +47,22 @@ header{position:relative;z-index:3;border:0}
 .publication p{margin-top:.4em;font-size:.94em}
 .end3{display:flex;align-items:center;gap:24px;border-top:1px solid var(--line);padding:30px 0 40px;flex-wrap:wrap}
 .end3 .offer{flex:1 1 340px;margin:0 auto 0 0;max-width:56ch;font-size:clamp(17px,1.35vw,22px);line-height:1.45;color:var(--ink)}.end3 .request,.end3 .other{margin:0}
-@media(max-width:1050px){.portrait .identity{width:55%;margin-right:5%}.jump3{gap:22px}.datum{gap:10px}}
+@media(max-width:1050px){.jump3{gap:22px}.datum{gap:10px}}
 @media(max-width:800px){
- .portrait{aspect-ratio:auto;background-size:cover;background-position:15% top;min-height:33vw}
- .portrait .identity{padding-block:1.5vw;width:55%;margin-right:4%}
- .identity h1{font-size:5.8vw}
- .identity .role{font-size:2.6vw}
- 
- 
- .profile,.results3,.columns3{grid-template-columns:1fr}
- .profile{gap:14px}.results3{gap:34px}.columns3{gap:26px}
+
+ .results3,.columns3{grid-template-columns:1fr}
+ .results3{gap:34px}.columns3{gap:26px}
  .jump3{gap:0 20px;font-size:15px}.jump3 a:last-child{margin:0}
  .proof{padding-top:16px}.datum b{font-size:clamp(38px,10.7vw,52px)}
  .end3{gap:17px}.end3 .offer{flex-basis:100%}
 }
 
 @media(max-width:570px){
- .portrait{display:block;background:#10293e;aspect-ratio:auto}
- .portrait .identity{margin:0;width:auto;padding:0;text-align:right}
- .identity .idtop{display:flex;flex-direction:column;justify-content:center;min-height:max(192px,54vw);padding:18px 5.5% 18px 44%;background:var(--photo) 20% top/cover no-repeat}
- .identity h1{font-size:clamp(27px,8.3vw,46px);line-height:1.01}
- .identity .role{font-size:clamp(15px,4.1vw,21px)}
- 
- 
+
  .profile p{font-size:17px}.jump3{gap:0 15px;font-size:14px}.bio h2{font-size:30px}
  .steps3 section{grid-template-columns:1.6em 1fr;gap:6px}
 }
-@media print{.portrait{print-color-adjust:exact;-webkit-print-color-adjust:exact}.proof,.publication,.steps3 section{break-inside:avoid}.end3,.jump3{display:none}}
+@media print{.proof,.publication,.steps3 section{break-inside:avoid}.end3,.jump3{display:none}}
 </style></head><body id="inicio">
 <header class="wrap">
 <a class="brand" href="/">Ricardo Aldana</a>
@@ -101,13 +81,9 @@ header{position:relative;z-index:3;border:0}
 </details>
 </header>
 <main class="bio">
-<section class="portrait" aria-labelledby="name">
-<div class="identity"><div class="idtop"><h1 id="name">Ricardo Aldana</h1>
-<p class="role">Especialista em<br>Gente, Cultura e Performance</p></div>
-</div>
-</section>
 <div class="wrap profile" id="minibio" data-version="RA-BIO-01-v1.0">
-<p>Olá, eu sou Ricardo Aldana, especialista em Gente, Cultura e Performance. Trabalhar nessas três áreas é mais que uma escolha profissional. É um propósito de vida que orienta minha trajetória.</p>
+<h1>Olá, eu sou Ricardo Aldana, especialista em Gente, Cultura e Performance.</h1>
+<p>Trabalhar nessas três áreas é mais que uma escolha profissional. É um propósito de vida que orienta minha trajetória.</p>
 <p>Construí minha carreira combinando atuação direta nas organizações, consultoria e treinamento em sala de aula. Trabalhei com empresas de diferentes portes e segmentos, como tecnologia em saúde (Funcional Health Tech), serviços estratégicos (Sutherland), telecomunicações (GVT e TIM) e bens de consumo (Heineken), entre outros.</p>
 <p>A prática me ensina como as coisas funcionam, e a teoria me permite compreender por quê. Hoje, como pesquisador do Lab ENGIN (UFSC), investigo o impacto da aprendizagem organizacional na performance e nos resultados das organizações. Também pesquiso a aplicação da inteligência artificial na gestão de pessoas.</p>
 <p>Sou mestrando em Administração pela UFSC e economista pela UERJ, com especialização em Psicologia Organizacional e Pedagogia Empresarial.</p>
