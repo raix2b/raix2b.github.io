@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quem eu sou · Ricardo Aldana</title><meta name="description" content="Ricardo Aldana, consultor especialista em Gente, Cultura e Performance. Resultados de projetos, método de trabalho, pesquisa e publicações."><link rel="stylesheet" href="/estilo.css?v=5">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quem eu sou · Ricardo Aldana</title><meta name="description" content="Ricardo Aldana, especialista em Gente, Cultura e Performance. Resultados de projetos, método de trabalho, pesquisa e publicações."><link rel="stylesheet" href="/estilo.css?v=5">
 <link rel="stylesheet" href="/producao-tecnica.css?v=4">
 <link rel="stylesheet" href="/contatos.css?v=3">
 <script defer src="/contatos.js?v=3"></script>
@@ -20,10 +20,10 @@ header{position:relative;z-index:3;border:0}
 .portrait .identity{margin:3% 6.5% 3% auto;width:54%;text-align:right}
 .identity h1{font-size:clamp(41px,5.2vw,98px);font-weight:700;letter-spacing:-.043em}
 .identity .role{color:#e8f3fa;font-size:clamp(18px,1.84vw,34px);line-height:1.22;letter-spacing:-.02em;margin:.52em 0 0}
-.identity .promise{color:white;font-size:clamp(17px,1.44vw,27px);line-height:1.42;max-width:44ch;margin:1.25em 0 0 auto}
-.identity .promise:before{content:"";display:block;margin:0 0 1em auto;width:3em;border-top:2px solid #aac9df}
-.profile{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:clamp(28px,3vw,58px) 0}
-.profile p{font-size:clamp(18px,1.43vw,25px);line-height:1.45}
+
+
+.profile{display:block;max-width:74ch;margin-inline:auto;font-size:clamp(18px,1.43vw,25px);padding:clamp(28px,3vw,58px) 0}
+.profile p{font-size:inherit;line-height:1.55;margin:0}.profile p+p{margin-top:1em}.profile p:first-child{color:var(--ink)}
 .profile b,.bio strong{color:var(--ink);font-weight:600}
 .jump3{display:flex;gap:4%;align-items:center;border-block:1px solid var(--line);color:var(--blue);font-size:clamp(15px,1.12vw,19px);font-weight:bold;flex-wrap:wrap;padding:8px 0}
 .jump3 a{padding:9px 0}.jump3 a:last-child{margin-left:auto}
@@ -55,20 +55,20 @@ header{position:relative;z-index:3;border:0}
 .publication b{display:block;line-height:1.3;font-size:1.06em;letter-spacing:-.02em}
 .publication p{margin-top:.4em;font-size:.94em}
 .end3{display:flex;align-items:center;gap:24px;border-top:1px solid var(--line);padding:30px 0 40px;flex-wrap:wrap}
-.end3 b{margin-right:auto}.end3 .request,.end3 .other{margin:0}
+.end3 .offer{flex:1 1 340px;margin:0 auto 0 0;max-width:56ch;font-size:clamp(17px,1.35vw,22px);line-height:1.45;color:var(--ink)}.end3 .request,.end3 .other{margin:0}
 @media(max-width:1050px){.portrait .identity{width:55%;margin-right:5%}.jump3{gap:22px}.datum{gap:10px}}
 @media(max-width:800px){
  .portrait{aspect-ratio:auto;background-size:cover;background-position:15% top;min-height:33vw}
  .portrait .identity{padding-block:1.5vw;width:55%;margin-right:4%}
  .identity h1{font-size:5.8vw}
  .identity .role{font-size:2.6vw}
- .identity .promise{font-size:2.25vw;margin-top:.8em}
- .identity .promise:before{margin-bottom:.65em}
+ 
+ 
  .profile,.results3,.columns3{grid-template-columns:1fr}
  .profile{gap:14px}.results3{gap:34px}.columns3{gap:26px}
  .jump3{gap:0 20px;font-size:15px}.jump3 a:last-child{margin:0}
  .proof{padding-top:16px}.datum b{font-size:clamp(38px,10.7vw,52px)}
- .end3{gap:17px}.end3 b{flex-basis:100%}
+ .end3{gap:17px}.end3 .offer{flex-basis:100%}
 }
 
 @media(max-width:570px){
@@ -77,8 +77,8 @@ header{position:relative;z-index:3;border:0}
  .identity .idtop{display:flex;flex-direction:column;justify-content:center;min-height:max(192px,54vw);padding:18px 5.5% 18px 44%;background:var(--photo) 20% top/cover no-repeat}
  .identity h1{font-size:clamp(27px,8.3vw,46px);line-height:1.01}
  .identity .role{font-size:clamp(15px,4.1vw,21px)}
- .identity .promise{padding:5vw 5.5%;text-align:left;font-size:clamp(17px,4.3vw,21px);margin:0;max-width:none}
- .identity .promise:before{display:none}
+ 
+ 
  .profile p{font-size:17px}.jump3{gap:0 15px;font-size:14px}.bio h2{font-size:30px}
  .steps3 section{grid-template-columns:1.6em 1fr;gap:6px}
 }
@@ -103,12 +103,15 @@ header{position:relative;z-index:3;border:0}
 <main class="bio">
 <section class="portrait" aria-labelledby="name">
 <div class="identity"><div class="idtop"><h1 id="name">Ricardo Aldana</h1>
-<p class="role">Consultor especialista em<br>Gente, Cultura e Performance</p></div>
-<p class="promise">Complemento suas especialidades e amplio sua capacidade de entrega para viabilizar novas oportunidades de negócio.</p></div>
+<p class="role">Especialista em<br>Gente, Cultura e Performance</p></div>
+</div>
 </section>
-<div class="wrap profile">
-<p>Sou <b>economista pela UERJ</b>, especialista em Psicologia Organizacional e Pedagogia Empresarial pela UNOPAR e mestrando em Administração na UFSC.</p>
-<p>Minha experiência inclui <b>Funcional Health Tech, GVT e Heineken</b>, além de projetos de consultoria para a <b>TIM Brasil</b>. Na UFSC, integro o grupo de pesquisa Lab ENGIN.</p></div>
+<div class="wrap profile" id="minibio" data-version="RA-BIO-01-v1.0">
+<p>Olá, eu sou Ricardo Aldana, especialista em Gente, Cultura e Performance. Trabalhar nessas três áreas é mais que uma escolha profissional. É um propósito de vida que orienta minha trajetória.</p>
+<p>Construí minha carreira combinando atuação direta nas organizações, consultoria e treinamento em sala de aula. Trabalhei com empresas de diferentes portes e segmentos, como tecnologia em saúde (Funcional Health Tech), serviços estratégicos (Sutherland), telecomunicações (GVT e TIM) e bens de consumo (Heineken), entre outros.</p>
+<p>A prática me ensina como as coisas funcionam, e a teoria me permite compreender por quê. Hoje, como pesquisador do Lab ENGIN (UFSC), investigo o impacto da aprendizagem organizacional na performance e nos resultados das organizações. Também pesquiso a aplicação da inteligência artificial na gestão de pessoas.</p>
+<p>Sou mestrando em Administração pela UFSC e economista pela UERJ, com especialização em Psicologia Organizacional e Pedagogia Empresarial.</p>
+</div>
 <div class="wrap jump3" role="navigation" aria-label="Nesta página"><a href="#resultados">Resultados</a><a href="#metodo">Método</a><a href="#pesquisa">Pesquisa e publicações</a><a href="/contato.html">Entrar em contato ↗</a></div>
 <section class="wrap block3" id="resultados"><span class="eyebrow">Experiência profissional</span><h2>O que mudou na operação?</h2>
 <div class="results3"><section class="proof"><h3>Capacidade de entrega</h3><p class="org">TIM Brasil · Projeto de consultoria</p><div class="datum"><b>15 → 60</b><svg aria-hidden="true" viewBox="0 0 180 48"><rect x="1" y="1" width="9" height="9" fill="#172e47"/><rect x="13" y="1" width="9" height="9" fill="#172e47"/><rect x="25" y="1" width="9" height="9" fill="#172e47"/><rect x="37" y="1" width="9" height="9" fill="#172e47"/><rect x="49" y="1" width="9" height="9" fill="#172e47"/><rect x="61" y="1" width="9" height="9" fill="#172e47"/><rect x="73" y="1" width="9" height="9" fill="#172e47"/><rect x="85" y="1" width="9" height="9" fill="#172e47"/><rect x="97" y="1" width="9" height="9" fill="#172e47"/><rect x="109" y="1" width="9" height="9" fill="#172e47"/><rect x="121" y="1" width="9" height="9" fill="#172e47"/><rect x="133" y="1" width="9" height="9" fill="#172e47"/><rect x="145" y="1" width="9" height="9" fill="#172e47"/><rect x="157" y="1" width="9" height="9" fill="#172e47"/><rect x="169" y="1" width="9" height="9" fill="#172e47"/><rect x="1" y="13" width="9" height="9" fill="#80a9ca"/><rect x="13" y="13" width="9" height="9" fill="#80a9ca"/><rect x="25" y="13" width="9" height="9" fill="#80a9ca"/><rect x="37" y="13" width="9" height="9" fill="#80a9ca"/><rect x="49" y="13" width="9" height="9" fill="#80a9ca"/><rect x="61" y="13" width="9" height="9" fill="#80a9ca"/><rect x="73" y="13" width="9" height="9" fill="#80a9ca"/><rect x="85" y="13" width="9" height="9" fill="#80a9ca"/><rect x="97" y="13" width="9" height="9" fill="#80a9ca"/><rect x="109" y="13" width="9" height="9" fill="#80a9ca"/><rect x="121" y="13" width="9" height="9" fill="#80a9ca"/><rect x="133" y="13" width="9" height="9" fill="#80a9ca"/><rect x="145" y="13" width="9" height="9" fill="#80a9ca"/><rect x="157" y="13" width="9" height="9" fill="#80a9ca"/><rect x="169" y="13" width="9" height="9" fill="#80a9ca"/><rect x="1" y="25" width="9" height="9" fill="#80a9ca"/><rect x="13" y="25" width="9" height="9" fill="#80a9ca"/><rect x="25" y="25" width="9" height="9" fill="#80a9ca"/><rect x="37" y="25" width="9" height="9" fill="#80a9ca"/><rect x="49" y="25" width="9" height="9" fill="#80a9ca"/><rect x="61" y="25" width="9" height="9" fill="#80a9ca"/><rect x="73" y="25" width="9" height="9" fill="#80a9ca"/><rect x="85" y="25" width="9" height="9" fill="#80a9ca"/><rect x="97" y="25" width="9" height="9" fill="#80a9ca"/><rect x="109" y="25" width="9" height="9" fill="#80a9ca"/><rect x="121" y="25" width="9" height="9" fill="#80a9ca"/><rect x="133" y="25" width="9" height="9" fill="#80a9ca"/><rect x="145" y="25" width="9" height="9" fill="#80a9ca"/><rect x="157" y="25" width="9" height="9" fill="#80a9ca"/><rect x="169" y="25" width="9" height="9" fill="#80a9ca"/><rect x="1" y="37" width="9" height="9" fill="#80a9ca"/><rect x="13" y="37" width="9" height="9" fill="#80a9ca"/><rect x="25" y="37" width="9" height="9" fill="#80a9ca"/><rect x="37" y="37" width="9" height="9" fill="#80a9ca"/><rect x="49" y="37" width="9" height="9" fill="#80a9ca"/><rect x="61" y="37" width="9" height="9" fill="#80a9ca"/><rect x="73" y="37" width="9" height="9" fill="#80a9ca"/><rect x="85" y="37" width="9" height="9" fill="#80a9ca"/><rect x="97" y="37" width="9" height="9" fill="#80a9ca"/><rect x="109" y="37" width="9" height="9" fill="#80a9ca"/><rect x="121" y="37" width="9" height="9" fill="#80a9ca"/><rect x="133" y="37" width="9" height="9" fill="#80a9ca"/><rect x="145" y="37" width="9" height="9" fill="#80a9ca"/><rect x="157" y="37" width="9" height="9" fill="#80a9ca"/><rect x="169" y="37" width="9" height="9" fill="#80a9ca"/></svg></div><p class="measure">O número de instrutores quadruplicou.</p><p>Capacitei equipes de atendimento em quatro cidades e formei multiplicadores para dar continuidade ao programa.</p><p class="benefit">Com instrutores locais preparados, você pode atender mais turmas sem concentrar a agenda em poucos especialistas.</p></section>
@@ -135,7 +138,7 @@ header{position:relative;z-index:3;border:0}
 <a class="publication" href="https://proceeding.ciki.ufsc.br/index.php/ciki/article/view/1676" target="_blank" rel="noopener noreferrer"><span>2025 · Estudo de caso · Congresso CIKI</span><b>Maturidade da educação corporativa em uma empresa brasileira</b><p>Aplicamos o modelo de Universidade Corporativa em Rede para identificar oportunidades de integração com a estratégia.</p></a>
 <a class="publication" href="https://doi.org/10.54715/arque.978-65-84549-56-2.010" target="_blank" rel="noopener noreferrer"><span>2025 · Capítulo de livro</span><b>Trabalho remoto e gestão do conhecimento</b><p>Como a liderança, a tecnologia e a organização do trabalho influenciam a troca de conhecimento a distância.</p></a>
 </div></section>
-<div class="wrap end3"><b>Ricardo Aldana</b><a class="other" href="/#servicos">O que eu faço</a><a class="request" href="/contato.html">Entrar em contato <span aria-hidden="true">↗</span></a></div>
+<div class="wrap end3"><p class="offer">Complemento suas especialidades e amplio sua capacidade de entrega para viabilizar novas oportunidades de negócio.</p><a class="other" href="/#servicos">O que eu faço</a><a class="request" href="/contato.html">Entrar em contato <span aria-hidden="true">↗</span></a></div>
 </main><footer><div class="wrap"><a href="#inicio">Voltar ao início ↑</a><a href="/acervo.html">Acervo</a><a href="/contato.html">Contato</a></div></footer><script>
 
 document.querySelectorAll('.compact a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.compact').open=false))
