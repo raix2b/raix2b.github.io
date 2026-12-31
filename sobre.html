@@ -2,26 +2,8 @@
 <link rel="stylesheet" href="/producao-tecnica.css?v=4">
 <link rel="stylesheet" href="/contatos.css?v=3">
 <script defer src="/contatos.js?v=3"></script>
+<link rel="stylesheet" href="/navegacao.css">
 <style>
-
-header>nav{gap:min(2.15vw,38px)}
-header{position:relative;z-index:3;border:0}
-@media(min-width:931px) and (max-width:1140px){header>nav{gap:1.25vw;font-size:14px}}
-.bio{max-width:1920px;margin:auto;font-size:clamp(17px,1.3vw,22px);line-height:1.48;letter-spacing:-.012em}
-.bio p{color:var(--muted);text-wrap:pretty}
-.bio h1,.bio h2,.bio h3{margin:0;line-height:1.1;text-wrap:balance}
-.bio h2{font-size:clamp(32px,3.3vw,54px);letter-spacing:-.05em}
-.bio h3{font-size:clamp(22px,1.75vw,30px);letter-spacing:-.032em}
-
-.profile{display:block;max-width:74ch;margin-inline:auto;font-size:clamp(18px,1.43vw,25px);padding:clamp(28px,3vw,58px) 0}
-.profile p{font-size:inherit;line-height:1.55;margin:0}.profile p+p{margin-top:1em}.bio .profile h1{font-size:clamp(26px,2.6vw,42px);letter-spacing:-.035em;line-height:1.17;color:var(--ink);margin-bottom:.55em}.profile h1+p{color:var(--ink)}
-.profile b,.bio strong{color:var(--ink);font-weight:600}
-.jump3{display:flex;gap:4%;align-items:center;border-block:1px solid var(--line);color:var(--blue);font-size:clamp(15px,1.12vw,19px);font-weight:bold;flex-wrap:wrap;padding:8px 0}
-.jump3 a{padding:9px 0}.jump3 a:last-child{margin-left:auto}
-.jump3 a:hover,.publication:hover{text-decoration:underline;text-underline-offset:4px}
-.block3{padding-block:clamp(42px,4.7vw,82px)}
-.eyebrow{color:var(--blue);display:block;font-size:clamp(12px,.93vw,16px);font-weight:bold;letter-spacing:.11em;text-transform:uppercase;margin-bottom:14px}
-.results3{display:grid;grid-template-columns:1fr 1fr;column-gap:6%;row-gap:clamp(38px,4vw,70px);margin-top:clamp(30px,3vw,52px)}
 .proof{border-top:1px solid var(--line);padding-top:20px}
 .proof h3{line-height:1.18}
 .proof .org{color:var(--blue);font-size:.87em;margin:.4em 0 1.2em;font-weight:bold}
@@ -31,40 +13,19 @@ header{position:relative;z-index:3;border:0}
 .proof .measure{font-size:1.04em;line-height:1.36;color:var(--ink);font-weight:600;letter-spacing:-.018em}
 .proof p+p{margin-top:.75em}
 .proof .benefit{border-left:3px solid #80a9ca;padding-left:15px;font-size:.96em;color:var(--ink)}
-.band3{background:#eaf1f6}
-.columns3{display:grid;grid-template-columns:36% 1fr;gap:6%}
-.columns3 h2{margin:0 0 .53em}
-.columns3 p+p{margin-top:1em}
-.steps3{display:grid;gap:18px}
-.steps3 section{padding-top:17px;border-top:1px solid #a8bfce;display:grid;grid-template-columns:2em auto;gap:10px}
-.steps3 h3{margin-bottom:.4em}
-.steps3 span{color:var(--blue);font-size:1em;font-variant-numeric:tabular-nums;font-weight:bold}
-.research3 h3{margin-bottom:.55em}
 .publication{display:block;padding:18px 34px 18px 0;border-top:1px solid var(--line);position:relative}
 .publication:after{content:"↗";position:absolute;right:0;top:16px;color:var(--blue);font-size:1.2em}
 .publication span{font-size:.78em;color:var(--blue);display:block;font-weight:bold;letter-spacing:.02em;margin-bottom:.36em}
 .publication b{display:block;line-height:1.3;font-size:1.06em;letter-spacing:-.02em}
 .publication p{margin-top:.4em;font-size:.94em}
-.end3{display:flex;align-items:center;gap:24px;border-top:1px solid var(--line);padding:30px 0 40px;flex-wrap:wrap}
-.end3 .offer{flex:1 1 340px;margin:0 auto 0 0;max-width:56ch;font-size:clamp(17px,1.35vw,22px);line-height:1.45;color:var(--ink)}.end3 .request,.end3 .other{margin:0}
-@media(max-width:1050px){.jump3{gap:22px}.datum{gap:10px}}
-@media(max-width:800px){
-
- .results3,.columns3{grid-template-columns:1fr}
- .results3{gap:34px}.columns3{gap:26px}
- .jump3{gap:0 20px;font-size:15px}.jump3 a:last-child{margin:0}
- .proof{padding-top:16px}.datum b{font-size:clamp(38px,10.7vw,52px)}
- .end3{gap:17px}.end3 .offer{flex-basis:100%}
-}
-
-@media(max-width:570px){
-
- .profile p{font-size:17px}.jump3{gap:0 15px;font-size:14px}.bio h2{font-size:30px}
- .steps3 section{grid-template-columns:1.6em 1fr;gap:6px}
-}
-@media print{.proof,.publication,.steps3 section{break-inside:avoid}.end3,.jump3{display:none}}
-</style></head><body id="inicio">
-<header class="wrap">
+.results .proof{border-top:1px solid var(--line);padding-top:20px}
+.results .datum svg{width:36%;max-width:174px}
+.results .datum b{font-size:clamp(30px,3.1vw,50px)}
+.results .measure{color:var(--ink);font-weight:600}
+.papers a{display:block;border-top:1px solid var(--line);padding-top:16px}
+.papers a:hover b{text-decoration:underline}
+</style></head>
+<body id="inicio"><header class="wrap">
 <a class="brand" href="/">Ricardo Aldana</a>
 <nav aria-label="Principal"><a href="#inicio" aria-current="page">Quem eu sou</a><a href="/#perfis">Qual o seu perfil?</a>
 <a href="/#servicos">O que eu faço</a>
@@ -80,41 +41,44 @@ header{position:relative;z-index:3;border:0}
 <a href="/contato.html">Contato</a></nav>
 </details>
 </header>
-<main class="bio">
-<div class="wrap profile" id="minibio" data-version="RA-BIO-01-v1.0">
-<h1>Olá, eu sou Ricardo Aldana, especialista em Gente, Cultura e Performance.</h1>
-<p>Trabalhar nessas três áreas é mais que uma escolha profissional. É um propósito de vida que orienta minha trajetória.</p>
-<p>Construí minha carreira combinando atuação direta nas organizações, consultoria e treinamento em sala de aula. Trabalhei com empresas de diferentes portes e segmentos, como tecnologia em saúde (Funcional Health Tech), serviços estratégicos (Sutherland), telecomunicações (GVT e TIM) e bens de consumo (Heineken), entre outros.</p>
+
+<main>
+<section class="wrap intro" id="minibio" data-version="RA-BIO-01-v1.0">
+<a class="label" href="/">← Início</a>
+<h1>Quem eu sou</h1>
+<img src="/ix-padrao.svg?v=2" alt="">
+<p>Olá, eu sou Ricardo Aldana, especialista em Gente, Cultura e Performance. Trabalhar nessas três áreas é mais que uma escolha profissional. É um propósito de vida que orienta minha trajetória.</p>
+</section>
+<section class="wrap split first"><h2>Minha trajetória</h2>
+<div><p>Construí minha carreira combinando atuação direta nas organizações, consultoria e treinamento em sala de aula. Trabalhei com empresas de diferentes portes e segmentos, como tecnologia em saúde (Funcional Health Tech), serviços estratégicos (Sutherland), telecomunicações (GVT e TIM) e bens de consumo (Heineken), entre outros.</p>
 <p>A prática me ensina como as coisas funcionam, e a teoria me permite compreender por quê. Hoje, como pesquisador do Lab ENGIN (UFSC), investigo o impacto da aprendizagem organizacional na performance e nos resultados das organizações. Também pesquiso a aplicação da inteligência artificial na gestão de pessoas.</p>
-<p>Sou mestrando em Administração pela UFSC e economista pela UERJ, com especialização em Psicologia Organizacional e Pedagogia Empresarial.</p>
-</div>
-<div class="wrap jump3" role="navigation" aria-label="Nesta página"><a href="#resultados">Resultados</a><a href="#metodo">Método</a><a href="#pesquisa">Pesquisa e publicações</a><a href="/contato.html">Entrar em contato ↗</a></div>
-<section class="wrap block3" id="resultados"><span class="eyebrow">Experiência profissional</span><h2>O que mudou na operação?</h2>
-<div class="results3"><section class="proof"><h3>Capacidade de entrega</h3><p class="org">TIM Brasil · Projeto de consultoria</p><div class="datum"><b>15 → 60</b><svg aria-hidden="true" viewBox="0 0 180 48"><rect x="1" y="1" width="9" height="9" fill="#172e47"/><rect x="13" y="1" width="9" height="9" fill="#172e47"/><rect x="25" y="1" width="9" height="9" fill="#172e47"/><rect x="37" y="1" width="9" height="9" fill="#172e47"/><rect x="49" y="1" width="9" height="9" fill="#172e47"/><rect x="61" y="1" width="9" height="9" fill="#172e47"/><rect x="73" y="1" width="9" height="9" fill="#172e47"/><rect x="85" y="1" width="9" height="9" fill="#172e47"/><rect x="97" y="1" width="9" height="9" fill="#172e47"/><rect x="109" y="1" width="9" height="9" fill="#172e47"/><rect x="121" y="1" width="9" height="9" fill="#172e47"/><rect x="133" y="1" width="9" height="9" fill="#172e47"/><rect x="145" y="1" width="9" height="9" fill="#172e47"/><rect x="157" y="1" width="9" height="9" fill="#172e47"/><rect x="169" y="1" width="9" height="9" fill="#172e47"/><rect x="1" y="13" width="9" height="9" fill="#80a9ca"/><rect x="13" y="13" width="9" height="9" fill="#80a9ca"/><rect x="25" y="13" width="9" height="9" fill="#80a9ca"/><rect x="37" y="13" width="9" height="9" fill="#80a9ca"/><rect x="49" y="13" width="9" height="9" fill="#80a9ca"/><rect x="61" y="13" width="9" height="9" fill="#80a9ca"/><rect x="73" y="13" width="9" height="9" fill="#80a9ca"/><rect x="85" y="13" width="9" height="9" fill="#80a9ca"/><rect x="97" y="13" width="9" height="9" fill="#80a9ca"/><rect x="109" y="13" width="9" height="9" fill="#80a9ca"/><rect x="121" y="13" width="9" height="9" fill="#80a9ca"/><rect x="133" y="13" width="9" height="9" fill="#80a9ca"/><rect x="145" y="13" width="9" height="9" fill="#80a9ca"/><rect x="157" y="13" width="9" height="9" fill="#80a9ca"/><rect x="169" y="13" width="9" height="9" fill="#80a9ca"/><rect x="1" y="25" width="9" height="9" fill="#80a9ca"/><rect x="13" y="25" width="9" height="9" fill="#80a9ca"/><rect x="25" y="25" width="9" height="9" fill="#80a9ca"/><rect x="37" y="25" width="9" height="9" fill="#80a9ca"/><rect x="49" y="25" width="9" height="9" fill="#80a9ca"/><rect x="61" y="25" width="9" height="9" fill="#80a9ca"/><rect x="73" y="25" width="9" height="9" fill="#80a9ca"/><rect x="85" y="25" width="9" height="9" fill="#80a9ca"/><rect x="97" y="25" width="9" height="9" fill="#80a9ca"/><rect x="109" y="25" width="9" height="9" fill="#80a9ca"/><rect x="121" y="25" width="9" height="9" fill="#80a9ca"/><rect x="133" y="25" width="9" height="9" fill="#80a9ca"/><rect x="145" y="25" width="9" height="9" fill="#80a9ca"/><rect x="157" y="25" width="9" height="9" fill="#80a9ca"/><rect x="169" y="25" width="9" height="9" fill="#80a9ca"/><rect x="1" y="37" width="9" height="9" fill="#80a9ca"/><rect x="13" y="37" width="9" height="9" fill="#80a9ca"/><rect x="25" y="37" width="9" height="9" fill="#80a9ca"/><rect x="37" y="37" width="9" height="9" fill="#80a9ca"/><rect x="49" y="37" width="9" height="9" fill="#80a9ca"/><rect x="61" y="37" width="9" height="9" fill="#80a9ca"/><rect x="73" y="37" width="9" height="9" fill="#80a9ca"/><rect x="85" y="37" width="9" height="9" fill="#80a9ca"/><rect x="97" y="37" width="9" height="9" fill="#80a9ca"/><rect x="109" y="37" width="9" height="9" fill="#80a9ca"/><rect x="121" y="37" width="9" height="9" fill="#80a9ca"/><rect x="133" y="37" width="9" height="9" fill="#80a9ca"/><rect x="145" y="37" width="9" height="9" fill="#80a9ca"/><rect x="157" y="37" width="9" height="9" fill="#80a9ca"/><rect x="169" y="37" width="9" height="9" fill="#80a9ca"/></svg></div><p class="measure">O número de instrutores quadruplicou.</p><p>Capacitei equipes de atendimento em quatro cidades e formei multiplicadores para dar continuidade ao programa.</p><p class="benefit">Com instrutores locais preparados, você pode atender mais turmas sem concentrar a agenda em poucos especialistas.</p></section>
+<p>Sou mestrando em Administração pela UFSC e economista pela UERJ, com especialização em Psicologia Organizacional e Pedagogia Empresarial.</p></div></section>
+<section class="tint" id="resultados"><div class="wrap newPart">
+<h2>Experiência e resultados</h2>
+<div class="skills long results"><section class="proof"><h3>Capacidade de entrega</h3><p class="org">TIM Brasil · Projeto de consultoria</p><div class="datum"><b>15 → 60</b><svg aria-hidden="true" viewBox="0 0 180 48"><rect x="1" y="1" width="9" height="9" fill="#172e47"/><rect x="13" y="1" width="9" height="9" fill="#172e47"/><rect x="25" y="1" width="9" height="9" fill="#172e47"/><rect x="37" y="1" width="9" height="9" fill="#172e47"/><rect x="49" y="1" width="9" height="9" fill="#172e47"/><rect x="61" y="1" width="9" height="9" fill="#172e47"/><rect x="73" y="1" width="9" height="9" fill="#172e47"/><rect x="85" y="1" width="9" height="9" fill="#172e47"/><rect x="97" y="1" width="9" height="9" fill="#172e47"/><rect x="109" y="1" width="9" height="9" fill="#172e47"/><rect x="121" y="1" width="9" height="9" fill="#172e47"/><rect x="133" y="1" width="9" height="9" fill="#172e47"/><rect x="145" y="1" width="9" height="9" fill="#172e47"/><rect x="157" y="1" width="9" height="9" fill="#172e47"/><rect x="169" y="1" width="9" height="9" fill="#172e47"/><rect x="1" y="13" width="9" height="9" fill="#80a9ca"/><rect x="13" y="13" width="9" height="9" fill="#80a9ca"/><rect x="25" y="13" width="9" height="9" fill="#80a9ca"/><rect x="37" y="13" width="9" height="9" fill="#80a9ca"/><rect x="49" y="13" width="9" height="9" fill="#80a9ca"/><rect x="61" y="13" width="9" height="9" fill="#80a9ca"/><rect x="73" y="13" width="9" height="9" fill="#80a9ca"/><rect x="85" y="13" width="9" height="9" fill="#80a9ca"/><rect x="97" y="13" width="9" height="9" fill="#80a9ca"/><rect x="109" y="13" width="9" height="9" fill="#80a9ca"/><rect x="121" y="13" width="9" height="9" fill="#80a9ca"/><rect x="133" y="13" width="9" height="9" fill="#80a9ca"/><rect x="145" y="13" width="9" height="9" fill="#80a9ca"/><rect x="157" y="13" width="9" height="9" fill="#80a9ca"/><rect x="169" y="13" width="9" height="9" fill="#80a9ca"/><rect x="1" y="25" width="9" height="9" fill="#80a9ca"/><rect x="13" y="25" width="9" height="9" fill="#80a9ca"/><rect x="25" y="25" width="9" height="9" fill="#80a9ca"/><rect x="37" y="25" width="9" height="9" fill="#80a9ca"/><rect x="49" y="25" width="9" height="9" fill="#80a9ca"/><rect x="61" y="25" width="9" height="9" fill="#80a9ca"/><rect x="73" y="25" width="9" height="9" fill="#80a9ca"/><rect x="85" y="25" width="9" height="9" fill="#80a9ca"/><rect x="97" y="25" width="9" height="9" fill="#80a9ca"/><rect x="109" y="25" width="9" height="9" fill="#80a9ca"/><rect x="121" y="25" width="9" height="9" fill="#80a9ca"/><rect x="133" y="25" width="9" height="9" fill="#80a9ca"/><rect x="145" y="25" width="9" height="9" fill="#80a9ca"/><rect x="157" y="25" width="9" height="9" fill="#80a9ca"/><rect x="169" y="25" width="9" height="9" fill="#80a9ca"/><rect x="1" y="37" width="9" height="9" fill="#80a9ca"/><rect x="13" y="37" width="9" height="9" fill="#80a9ca"/><rect x="25" y="37" width="9" height="9" fill="#80a9ca"/><rect x="37" y="37" width="9" height="9" fill="#80a9ca"/><rect x="49" y="37" width="9" height="9" fill="#80a9ca"/><rect x="61" y="37" width="9" height="9" fill="#80a9ca"/><rect x="73" y="37" width="9" height="9" fill="#80a9ca"/><rect x="85" y="37" width="9" height="9" fill="#80a9ca"/><rect x="97" y="37" width="9" height="9" fill="#80a9ca"/><rect x="109" y="37" width="9" height="9" fill="#80a9ca"/><rect x="121" y="37" width="9" height="9" fill="#80a9ca"/><rect x="133" y="37" width="9" height="9" fill="#80a9ca"/><rect x="145" y="37" width="9" height="9" fill="#80a9ca"/><rect x="157" y="37" width="9" height="9" fill="#80a9ca"/><rect x="169" y="37" width="9" height="9" fill="#80a9ca"/></svg></div><p class="measure">O número de instrutores quadruplicou.</p><p>Capacitei equipes de atendimento em quatro cidades e formei multiplicadores para dar continuidade ao programa.</p><p class="benefit">Com instrutores locais preparados, você pode atender mais turmas sem concentrar a agenda em poucos especialistas.</p></section>
 <section class="proof"><h3>Desempenho na operação</h3><p class="org">Sutherland · Operações financeiras</p><div class="datum"><b>47 de 48</b><svg aria-hidden="true" viewBox="0 0 144 48"><rect x="1" y="1" width="9" height="9" fill="#35618a"/><rect x="13" y="1" width="9" height="9" fill="#35618a"/><rect x="25" y="1" width="9" height="9" fill="#35618a"/><rect x="37" y="1" width="9" height="9" fill="#35618a"/><rect x="49" y="1" width="9" height="9" fill="#35618a"/><rect x="61" y="1" width="9" height="9" fill="#35618a"/><rect x="73" y="1" width="9" height="9" fill="#35618a"/><rect x="85" y="1" width="9" height="9" fill="#35618a"/><rect x="97" y="1" width="9" height="9" fill="#35618a"/><rect x="109" y="1" width="9" height="9" fill="#35618a"/><rect x="121" y="1" width="9" height="9" fill="#35618a"/><rect x="133" y="1" width="9" height="9" fill="#35618a"/><rect x="1" y="13" width="9" height="9" fill="#35618a"/><rect x="13" y="13" width="9" height="9" fill="#35618a"/><rect x="25" y="13" width="9" height="9" fill="#35618a"/><rect x="37" y="13" width="9" height="9" fill="#35618a"/><rect x="49" y="13" width="9" height="9" fill="#35618a"/><rect x="61" y="13" width="9" height="9" fill="#35618a"/><rect x="73" y="13" width="9" height="9" fill="#35618a"/><rect x="85" y="13" width="9" height="9" fill="#35618a"/><rect x="97" y="13" width="9" height="9" fill="#35618a"/><rect x="109" y="13" width="9" height="9" fill="#35618a"/><rect x="121" y="13" width="9" height="9" fill="#35618a"/><rect x="133" y="13" width="9" height="9" fill="#35618a"/><rect x="1" y="25" width="9" height="9" fill="#35618a"/><rect x="13" y="25" width="9" height="9" fill="#35618a"/><rect x="25" y="25" width="9" height="9" fill="#35618a"/><rect x="37" y="25" width="9" height="9" fill="#35618a"/><rect x="49" y="25" width="9" height="9" fill="#35618a"/><rect x="61" y="25" width="9" height="9" fill="#35618a"/><rect x="73" y="25" width="9" height="9" fill="#35618a"/><rect x="85" y="25" width="9" height="9" fill="#35618a"/><rect x="97" y="25" width="9" height="9" fill="#35618a"/><rect x="109" y="25" width="9" height="9" fill="#35618a"/><rect x="121" y="25" width="9" height="9" fill="#35618a"/><rect x="133" y="25" width="9" height="9" fill="#35618a"/><rect x="1" y="37" width="9" height="9" fill="#35618a"/><rect x="13" y="37" width="9" height="9" fill="#35618a"/><rect x="25" y="37" width="9" height="9" fill="#35618a"/><rect x="37" y="37" width="9" height="9" fill="#35618a"/><rect x="49" y="37" width="9" height="9" fill="#35618a"/><rect x="61" y="37" width="9" height="9" fill="#35618a"/><rect x="73" y="37" width="9" height="9" fill="#35618a"/><rect x="85" y="37" width="9" height="9" fill="#35618a"/><rect x="97" y="37" width="9" height="9" fill="#35618a"/><rect x="109" y="37" width="9" height="9" fill="#35618a"/><rect x="121" y="37" width="9" height="9" fill="#35618a"/><rect x="133" y="37" width="9" height="9" fill="#d6e1ea"/></svg></div><p class="measure">profissionais elegíveis obtiveram a licença para operar e permaneciam na equipe aos 90 dias.</p><p>Planejei a formação técnica e acompanhei o processamento de pedidos na prática supervisionada. A certificação exigia o cumprimento dos padrões de qualidade e produtividade.</p><p class="benefit">Seu cliente pode decidir quando liberar cada profissional para a operação com base no trabalho que ele já consegue executar.</p></section>
 <section class="proof"><h3>Gestão de performance</h3><p class="org">Funcional Health Tech · Gente e Cultura</p><div class="datum"><b>98%</b><svg aria-hidden="true" viewBox="0 0 174 52"><rect y="9" width="174" height="12" fill="#dce6ec"/><rect y="9" width="170.52" height="12" fill="#35618a"/><path d="M139.2 3v24" stroke="#172e47" stroke-width="2.5"/><text x="136.2" y="44" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#415a71">Meta</text></svg></div><p class="measure">dos profissionais elegíveis participaram do ciclo completo de avaliação. A meta era 80%.</p><p>Combinei resultados individuais e comportamentos em uma matriz de avaliação. Preparei os líderes para interpretar os dados e decidir com a equipe o que desenvolver.</p><p class="benefit">Com esses critérios, seu cliente pode fundamentar decisões de reconhecimento e sucessão nas entregas e na conduta de cada profissional.</p></section>
-<section class="proof"><h3>Educação corporativa</h3><p class="org">GVT · Academia de Líderes</p><div class="datum"><b>35%</b><svg aria-hidden="true" viewBox="0 0 174 52"><rect y="9" width="174" height="12" fill="#dce6ec"/><rect y="9" width="162" height="12" fill="#35618a"/><path d="M120 3v24" stroke="#172e47" stroke-width="2.5"/><text x="117" y="44" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#415a71">Meta</text></svg></div><p class="measure">acima da meta de participação nas ações de desenvolvimento.</p><p>Reestruturei a Academia de Líderes com trilhas de aprendizagem e programas de certificação para um público de 2.000 gestores elegíveis.</p><p class="benefit">Para ampliar um programa de liderança, você pode organizar a formação por necessidades comuns e acompanhar a participação em cada trilha.</p></section></div></section>
-<div class="band3"><section class="wrap block3 columns3" id="metodo">
-<div><span class="eyebrow">Método</span><h2>Aprendizagem e performance</h2>
+<section class="proof"><h3>Educação corporativa</h3><p class="org">GVT · Academia de Líderes</p><div class="datum"><b>35%</b><svg aria-hidden="true" viewBox="0 0 174 52"><rect y="9" width="174" height="12" fill="#dce6ec"/><rect y="9" width="162" height="12" fill="#35618a"/><path d="M120 3v24" stroke="#172e47" stroke-width="2.5"/><text x="117" y="44" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#415a71">Meta</text></svg></div><p class="measure">acima da meta de participação nas ações de desenvolvimento.</p><p>Reestruturei a Academia de Líderes com trilhas de aprendizagem e programas de certificação para um público de 2.000 gestores elegíveis.</p><p class="benefit">Para ampliar um programa de liderança, você pode organizar a formação por necessidades comuns e acompanhar a participação em cada trilha.</p></section></div></div></section>
+<section class="wrap newPart" id="metodo"><h2>Aprendizagem e performance</h2>
+<ol class="track" aria-label="Método de trabalho"><li><h3>Estratégia</h3><p>Com a liderança, defino o ponto de partida, a meta, o prazo e os indicadores que vão orientar as decisões.</p></li>
+<li><h3>Diagnóstico</h3><p>Ouço quem executa o trabalho. Verifico o que depende de conhecimento, processos e tecnologia e como a cultura, a liderança e as relações na equipe afetam a execução.</p></li>
+<li><h3>Iniciativas</h3><p>Combino formação, prática e acompanhamento. Na GVT, por exemplo, revisei a infraestrutura de educação a distância e as ferramentas de produção de conteúdos digitais.</p></li>
+<li><h3>Análise de dados e gestão</h3><p>Comparo os indicadores com a situação inicial. Com a equipe, identifico o que funcionou, o que precisa mudar e quais práticas vale compartilhar.</p></li></ol>
+<div class="example"><h3>Método de trabalho</h3>
 <p>Começo pelo resultado que seu cliente precisa alcançar. Antes de propor um treinamento, investigo o que impede a equipe de chegar lá.</p>
 <p>Na Funcional Health Tech, por exemplo, levei para as reuniões de liderança atividades curtas sobre os indicadores em pauta. Cada encontro terminava com uma tarefa para aplicar com a equipe.</p>
-<p>Integrei a avaliação da aprendizagem ao <i>Balanced Scorecard</i>, o painel de gestão estratégica da empresa. Assim, os líderes podiam acompanhar a aprendizagem junto aos resultados do negócio.</p></div>
-<div class="steps3">
-<section><span>01</span><div><h3>Estratégia</h3><p>Com a liderança, defino o ponto de partida, a meta, o prazo e os indicadores que vão orientar as decisões.</p></div></section>
-<section><span>02</span><div><h3>Diagnóstico</h3><p>Ouço quem executa o trabalho. Verifico o que depende de conhecimento, processos e tecnologia e como a cultura, a liderança e as relações na equipe afetam a execução.</p></div></section>
-<section><span>03</span><div><h3>Iniciativas</h3><p>Combino formação, prática e acompanhamento. Na GVT, por exemplo, revisei a infraestrutura de educação a distância e as ferramentas de produção de conteúdos digitais.</p></div></section>
-<section><span>04</span><div><h3>Análise de dados e gestão</h3><p>Comparo os indicadores com a situação inicial. Com a equipe, identifico o que funcionou, o que precisa mudar e quais práticas vale compartilhar.</p></div></section>
-</div></section></div>
-<section class="wrap block3 columns3 research3" id="pesquisa">
-<div><span class="eyebrow">Pesquisa aplicada</span><h2>Como o conhecimento circula entre equipes?</h2>
+<p>Integrei a avaliação da aprendizagem ao <i>Balanced Scorecard</i>, o painel de gestão estratégica da empresa. Assim, os líderes podiam acompanhar a aprendizagem junto aos resultados do negócio.</p></div></section>
+<section class="tint" id="pesquisa"><div class="wrap split"><h2>Pesquisa aplicada</h2><div>
 <p>No Lab ENGIN, da Universidade Federal de Santa Catarina, pesquiso aprendizagem organizacional, gestão do conhecimento e universidades corporativas em rede.</p>
-<p>No grupo IA Gente, investigamos aplicações da inteligência artificial na gestão de pessoas. Organizo a biblioteca digital do grupo para que os participantes possam recuperar e utilizar o que foi compartilhado nas conversas.</p></div>
-<div><h3>Publicações em coautoria</h3>
+<p>No grupo IA Gente, investigamos aplicações da inteligência artificial na gestão de pessoas. Organizo a biblioteca digital do grupo para que os participantes possam recuperar e utilizar o que foi compartilhado nas conversas.</p></div></div></section>
+<section class="wrap newPart"><h2>Publicações em coautoria</h2>
+<div class="skills papers">
 <a class="publication" href="https://doi.org/10.54899/dcs.v23i88.4951" target="_blank" rel="noopener noreferrer"><span>2026 · Artigo · Revista DCS</span><b>Práticas de gestão do conhecimento em universidades corporativas em rede</b><p>Como a colaboração entre equipes ajuda a aplicar o que as pessoas aprendem.</p></a>
 <a class="publication" href="https://proceeding.ciki.ufsc.br/index.php/ciki/article/view/1676" target="_blank" rel="noopener noreferrer"><span>2025 · Estudo de caso · Congresso CIKI</span><b>Maturidade da educação corporativa em uma empresa brasileira</b><p>Aplicamos o modelo de Universidade Corporativa em Rede para identificar oportunidades de integração com a estratégia.</p></a>
 <a class="publication" href="https://doi.org/10.54715/arque.978-65-84549-56-2.010" target="_blank" rel="noopener noreferrer"><span>2025 · Capítulo de livro</span><b>Trabalho remoto e gestão do conhecimento</b><p>Como a liderança, a tecnologia e a organização do trabalho influenciam a troca de conhecimento a distância.</p></a>
 </div></section>
-<div class="wrap end3"><p class="offer">Complemento suas especialidades e amplio sua capacidade de entrega para viabilizar novas oportunidades de negócio.</p><a class="other" href="/#servicos">O que eu faço</a><a class="request" href="/contato.html">Entrar em contato <span aria-hidden="true">↗</span></a></div>
+<section class="wrap split demo"><h2>Conheça meu trabalho</h2>
+<div><p class="offer">Complemento suas especialidades e amplio sua capacidade de entrega para viabilizar novas oportunidades de negócio.</p><a class="other" href="/#servicos">O que eu faço</a><a class="request" href="/contato.html">Entrar em contato <span aria-hidden="true">↗</span></a></div></section>
 </main><footer><div class="wrap"><a href="#inicio">Voltar ao início ↑</a><a href="/acervo.html">Acervo</a><a href="/contato.html">Contato</a></div></footer><script>
 
 document.querySelectorAll('.compact a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.compact').open=false))
